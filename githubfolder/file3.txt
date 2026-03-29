@@ -1,0 +1,3 @@
+this is in file3
+this is for file3
+this is another file3
